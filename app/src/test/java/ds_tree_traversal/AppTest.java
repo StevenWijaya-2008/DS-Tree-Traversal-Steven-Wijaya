@@ -3,7 +3,4 @@
  */
 package ds_tree_traversal;
 
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
-
 
